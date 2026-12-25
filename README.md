@@ -2,8 +2,6 @@
 
 **Xshell / Xshell Plus session exporter** — a green (portable) WinForms app plus a PowerShell alternative. Reads locally saved sessions (`*.xsh`), decrypts the saved passwords, and exports **Name / IP / Port / Protocol / User / Password** to an on-screen grid or CSV.
 
-![Screenshot](docs/screenshot.png)
-
 ## Features
 
 - **Portable** — single exe, no installation; runs on any Windows 7/10/11 with the built-in .NET Framework 4.x
