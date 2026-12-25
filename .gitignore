@@ -1,0 +1,10 @@
+# Build intermediates
+obj/
+*.user
+*.suo
+*.pdb
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
